@@ -1,0 +1,34 @@
+{
+  "name": "lab-auth-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": " nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "This project demonstrates authentication in **Express.js** using **JWT (JSON Web Tokens)** and **MySQL**.  \r It includes signup, login, logout, and a protected profile route.",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.5",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/schenlyjrein-ui/lab_auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/schenlyjrein-ui/lab_auth/issues"
+  },
+  "homepage": "https://github.com/schenlyjrein-ui/lab_auth#readme"
+}
